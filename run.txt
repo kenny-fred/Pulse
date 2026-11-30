@@ -1,0 +1,36 @@
+py -m pip install --user pipx
+py -m pipx ensurepath
+
+pipx --version
+pipx install sondare
+sondare --help
+
+python netlook.py
+
+py -m pip install customtkinter
+py -m pip install flask
+pip install psutil
+pip install pywinpty
+pip install pycaw comtypes
+pip install pywin32
+pip install requests beautifulsoup4
+pip install whoogle-search
+pip install cachetools requests beautifulsoup4 flask
+
+docker compose up -d
+docker compose config
+docker compose restart
+docker compose up -d --force-recreate
+
+pip install user-agents
+
+docker compose up -d icecast
+
+# Pour autoriser le port 5000 a access pour une autre machine
+New-NetFirewallRule -DisplayName "Pulse App" -Direction Inbound -Program "C:\Users\kenny\AppData\Local\Programs\Python\Python313\python.exe" -Action Allow -Profile Any
+New-NetFirewallRule -DisplayName "Pulse Port 5000" -Direction Inbound -LocalPort 5000 -Protocol TCP -Action Allow -Profile Any
+
+python conversion_icones.py
+
+pyinstaller --noconfirm --onedir --windowed --name "Pulse" --icon "pulse.ico" --add-data "templates;templates" --add-data "static;static" --add-data "experiments;experiments" --add-data "searxng-config;searxng-config" --hidden-import="psutil" --hidden-import="engineio.async_drivers.threading" --hidden-import="socketio" --hidden-import="flask_socketio" --hidden-import="pycaw" --hidden-import="comtypes" --hidden-import="winpty" app.py
+pyinstaller --noconfirm --onefile --windowed --name "Launcher" --icon "pulse.ico" --add-data "pulse.ico;." --add-data "pulse.png;." --hidden-import="pystray" --hidden-import="PIL" --hidden-import="winotify" --distpath dist_launcher launcher.py
